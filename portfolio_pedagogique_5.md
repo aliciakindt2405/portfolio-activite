@@ -32,7 +32,7 @@ Proposer des activités pédagogiques :
 
 | Niveau | Activités possibles |
 |---|---|
-|  5e primaire | --- |
+|  5e primaire | Gardiens Numériques |
 |  6e primaire | Mot croisé |
 |  1ere secondaire |Jeu de l'oie|
 |  2e secondaire | Paires numériques|
@@ -111,31 +111,27 @@ Mot croisé de niveau P6 pour apprendre des termes numériques
 
 ---
 
-## Activité 4 — ---
+## Activité 4 — [Gardiens Numériques]
 
 **Description :**  
----
+Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser correctement les matériels informatiques et les espaces collaboratifs, en combinant le respect de la nétiquette, l'hygiène numérique sur postes partagés (déconnexion, secret des mots de passe), la minimisation des données personnelles et le réflexe de confiance envers un adulte en cas d'erreur
 
-**Public / niveau :** ---  
+**Public / niveau :** 5eme primaire (P5)  
 
-**Durée :** -----  
+**Durée :** +-1h30  
 
 **Matériel nécessaire :** 
-- 
-- 
-- 
-- 
-- 
-- 
+- 1 feuille de bloc par groupe (4 groupes)
+- 1 feuille A3 (pour la mise en commun)
+- Des marqueurs et surligneurs pour la mise en page
+- 1 paire de ciseau pour découper et distribuer les situations aux 4 groupes
+
 **Compétences travaillées :** 
-- 
--
-- 
-- 
+- Le travail de groupe
+- Interagir dans un espace numérique
+- Prévenir les risques causés par le numérique
 
-**Lien vers l'activité :** [Ouvrir l'activité](COLLER_LE_LIEN_ICI)
-
-**Lien vers les documents :** [Accéder aux documents](COLLER_LE_LIEN_ICI)
+**Lien vers l'activité :** [Ouvrir l'activité](Activité20%420%-20%Gardiens20%numériques)
 
 ---
 
