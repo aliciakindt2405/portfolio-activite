@@ -131,7 +131,7 @@ Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser corre
 - Interagir dans un espace numérique
 - Prévenir les risques causés par le numérique
 
-**Lien vers l'activité :** [Ouvrir l'activité](Activité20%420%-20%Gardiens20%numériques)
+**Lien vers l'activité :** [Ouvrir l'activité](/Activité20%420%-20%Gardiens20%numériques/)
 
 ---
 
