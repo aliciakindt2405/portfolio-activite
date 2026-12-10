@@ -1,0 +1,413 @@
+/* =========================================================
+   FEUILLE DE STYLE — Thème pastel doux et structuré
+   Utilisation : relier ce fichier à votre page HTML avec
+   <link rel="stylesheet" href="style.css">
+   ========================================================= */
+
+/* 1. Palette et réglages généraux */
+:root {
+  --pink: #f6cfe0;
+  --pink-soft: #fff0f6;
+  --lavender: #ded7f7;
+  --lavender-soft: #f4f1ff;
+  --blue: #cfe8f7;
+  --blue-soft: #eff8fd;
+  --mint: #d5eee3;
+  --mint-soft: #effaf4;
+  --peach: #ffe1d2;
+  --yellow: #fff1bd;
+
+  --ink: #3f4054;
+  --muted: #77788c;
+  --white: #ffffff;
+  --page: #fbf9fd;
+  --border: #ece7f1;
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --shadow: 0 10px 30px rgba(83, 69, 112, 0.08);
+  --shadow-hover: 0 14px 34px rgba(83, 69, 112, 0.14);
+  --content-width: 1080px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  padding: 40px 22px 60px;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 5%, rgba(246, 207, 224, 0.34), transparent 25rem),
+    radial-gradient(circle at 95% 18%, rgba(207, 232, 247, 0.42), transparent 27rem),
+    var(--page);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* 2. Zone principale */
+.container,
+.wrapper,
+main {
+  width: min(100%, var(--content-width));
+  margin-inline: auto;
+}
+
+main {
+  padding: clamp(22px, 5vw, 58px);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(236, 231, 241, 0.9);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+/* 3. En-tête / présentation */
+header,
+.hero {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 34px;
+  padding: clamp(28px, 5vw, 52px);
+  text-align: center;
+  background: linear-gradient(135deg, var(--pink-soft), var(--lavender-soft) 55%, var(--blue-soft));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+header h1,
+.hero h1 {
+  margin: 0 0 12px;
+  color: #66577f;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+header p,
+.hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+/* 4. Titres et paragraphes */
+h1, h2, h3, h4 {
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 42px 0 18px;
+  padding: 0 0 10px 15px;
+  color: #74618f;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  border-left: 5px solid var(--lavender);
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  margin: 24px 0 10px;
+  color: #668b88;
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+small,
+.small,
+.muted {
+  color: var(--muted);
+}
+
+/* 5. Liens */
+a {
+  color: #8566a8;
+  font-weight: 600;
+  text-decoration-color: #d8c8ed;
+  text-underline-offset: 4px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+a:hover {
+  color: #bd7298;
+  text-decoration-color: currentColor;
+}
+
+/* 6. Navigation */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 0 30px;
+}
+
+nav a {
+  padding: 8px 15px;
+  color: #6f6483;
+  background: var(--lavender-soft);
+  border: 1px solid #e8e0f8;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #59466f;
+  background: var(--lavender);
+}
+
+/* 7. Cartes et blocs de contenu */
+.card,
+section,
+article,
+.panel {
+  margin: 22px 0;
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 5px 18px rgba(83, 69, 112, 0.045);
+}
+
+.card:hover,
+.panel:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.card:nth-of-type(4n + 1) {
+  border-top: 5px solid var(--pink);
+}
+
+.card:nth-of-type(4n + 2) {
+  border-top: 5px solid var(--lavender);
+}
+
+.card:nth-of-type(4n + 3) {
+  border-top: 5px solid var(--blue);
+}
+
+.card:nth-of-type(4n) {
+  border-top: 5px solid var(--mint);
+}
+
+/* 8. Listes */
+ul,
+ol {
+  padding-left: 25px;
+}
+
+li {
+  margin: 7px 0;
+  padding-left: 3px;
+}
+
+li::marker {
+  color: #b28bbd;
+}
+
+/* 9. Encadrés colorés */
+.note,
+.info {
+  margin: 22px 0;
+  padding: 18px 22px;
+  background: var(--blue-soft);
+  border-left: 5px solid #a9d5ec;
+  border-radius: var(--radius-sm);
+}
+
+.success {
+  background: var(--mint-soft);
+  border-left: 5px solid #a9d9c3;
+}
+
+.warning {
+  background: #fff8df;
+  border-left: 5px solid #f0d47a;
+}
+
+.highlight {
+  background: var(--pink-soft);
+  border-left: 5px solid var(--pink);
+}
+
+/* 10. Images */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 18px auto;
+  border-radius: var(--radius-md);
+}
+
+figure {
+  margin: 24px 0;
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* 11. Tableaux */
+table {
+  width: 100%;
+  margin: 22px 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--radius-md);
+}
+
+th,
+td {
+  padding: 13px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  color: #66577f;
+  background: var(--lavender-soft);
+  font-weight: 700;
+}
+
+tr:nth-child(even) td {
+  background: #fcfaff;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+/* 12. Boutons */
+button,
+.button,
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  color: #5e5272;
+  background: var(--pink);
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+button:hover,
+.button:hover,
+.btn:hover {
+  background: #efbcd2;
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+/* 13. Code et citations */
+code {
+  padding: 3px 7px;
+  color: #755b91;
+  background: var(--lavender-soft);
+  border-radius: 6px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.92em;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 18px;
+  background: #f7f5fb;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+pre code {
+  padding: 0;
+  background: transparent;
+}
+
+blockquote {
+  margin: 22px 0;
+  padding: 16px 22px;
+  color: #71677f;
+  background: var(--pink-soft);
+  border-left: 5px solid var(--pink);
+  border-radius: var(--radius-sm);
+}
+
+/* 14. Pied de page */
+footer {
+  margin-top: 36px;
+  padding: 22px;
+  color: var(--muted);
+  text-align: center;
+  background: var(--mint-soft);
+  border: 1px solid #e0f1e8;
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+}
+
+/* 15. Accessibilité et affichage mobile */
+:focus-visible {
+  outline: 3px solid #a88bc9;
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 16px 12px 32px;
+  }
+
+  main {
+    padding: 18px;
+  }
+
+  header,
+  .hero {
+    padding: 28px 18px;
+  }
+
+  .card,
+  section,
+  article,
+  .panel {
+    padding: 18px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  nav {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
