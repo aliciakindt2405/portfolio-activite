@@ -186,11 +186,11 @@ Tu peux utiliser les activités pour :
 **Adresse e-mail :** [aliciakindt2405@gmail.com](mailto:aliciakindt2405@gmail.com)
 
 # Bibliographie
-### Activité 1, activité 2, activité 4: 
+### Activité 1, activité 2, activité 3: 
 Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle (https://chatgpt.com/)), **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
 
-### Activité 3: 
-Canva, Leçon: Info données sécurité, **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
+### Activité 4: 
+Canva (https://www.canva.com/fr_be/), Leçon: Info données sécurité, **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
 
 ### Activité 5: 
 Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
