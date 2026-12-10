@@ -4,7 +4,7 @@
 
 Bienvenue sur mon portfolio pédagogique. Vous trouverez ici une sélection d'activités conçues pour accompagner les apprentissages.
 
-Ce site rassemble des **activités, jeux, ressources et fiches pédagogiques** destinés principalement aux élèves et aux enseignants ayant comme base **le référentiel de formation manuelle, technique, technologique et numérique** de la fédération Wallonie-Bruxelles (Juin 2022).
+Ce site rassemble des **activités, jeux, ressources et fiches pédagogiques** destinés principalement aux élèves et aux enseignants ayant comme base **le référentiel de formation manuelle, technique, technologique et numérique** de la fédération Wallonie-Bruxelles (Juin 2022, (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)).
 
 ## Présentation:
 
@@ -187,11 +187,11 @@ Tu peux utiliser les activités pour :
 
 # Bibliographie
 ### Activité 1, activité 2, activité 4: 
-Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique**
+Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle (https://chatgpt.com/)), **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
 
 ### Activité 3: 
-Canva, Leçon: Info données sécurité, **référentiel de formation manuelle, technique, technologique et numérique**
+Canva, Leçon: Info données sécurité, **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
 
 ### Activité 5: 
-Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique**
+Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique** (https://ifpc-fwb.be/v5/documents/tc/refFMTTN.pdf)
 
