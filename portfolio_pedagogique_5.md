@@ -43,7 +43,7 @@ Proposer des activités pédagogiques :
 ## Activité 1 — [Jeu de l'oie]
 
 **Description :**  
-Jeu de l'oie adapter à un niveau S1 crée dans le but d'apprendre et de découvirir à la fois le numérique (hardware, software, ...)
+Jeu de l'oie adapter à un niveau S1 crée dans le but d'apprendre et de découvrir à la fois le numérique (hardware, software, ...). Cette activité est en lien avec le "RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE" sur la partie Volet 2 Numérique: INFORMATIONS ET DONNEES
 
 **Public / niveau :** 1ere secondaire (S1)  
 
