@@ -70,7 +70,8 @@ Jeu de l'oie adapter à un niveau S1 crée dans le but d'apprendre et de découv
 ## Activité 2 — [Les paires numériques]
 
 **Description :**  
-Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon ludique
+Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon ludique en ayant comme base le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: INFORMATIONS ET DONNEES et CREATIONS DE CONTENUS**
+
 
 **Public / niveau :** 2eme secondaire (S2)
 
