@@ -125,7 +125,7 @@ Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser corre
 
 **Matériel nécessaire :** 
 - 1 feuille de bloc par groupe (4 groupes)
-- 1 feuille A3 (pour la mise en commun, à apporter)
+- 1 feuille A3 (pour la mise en commun, non fournie)
 - Des marqueurs et surligneurs pour la mise en page
 - 1 paire de ciseau pour découper et distribuer les situations aux 4 groupes
 - Les feuilles avec les situations (à imprimer et découper pour distribuer aux élèves)
