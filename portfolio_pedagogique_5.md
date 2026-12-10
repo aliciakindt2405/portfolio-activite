@@ -93,7 +93,8 @@ Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon lu
 ## Activité 3 — [Mot croisé]
 
 **Description :**  
-Mot croisé de niveau P6 pour apprendre des termes numériques
+Mot croisé de niveau P6 pour apprendre des termes numériques à connaître, dans le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: CREATIONS DE CONTENUS ET SECURITE**
+
 
 **Public / niveau :** 6eme primaire (P6)  
 
@@ -115,7 +116,8 @@ Mot croisé de niveau P6 pour apprendre des termes numériques
 ## Activité 4 — [Gardiens Numériques]
 
 **Description :**  
-Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser correctement les matériels informatiques et les espaces collaboratifs, en combinant le respect de la nétiquette, l'hygiène numérique sur postes partagés (déconnexion, secret des mots de passe), la minimisation des données personnelles et le réflexe de confiance envers un adulte en cas d'erreur
+Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser correctement les matériels informatiques et les espaces collaboratifs, en combinant le respect de la nétiquette, l'hygiène numérique sur postes partagés (déconnexion, secret des mots de passe), la minimisation des données personnelles et le réflexe de confiance envers un adulte en cas d'erreur. Basé sur le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: CREATIONS DE CONTENUS et COMMUNICATION ET COLLABORATION**
+
 
 **Public / niveau :** 5eme primaire (P5)  
 
@@ -123,9 +125,10 @@ Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser corre
 
 **Matériel nécessaire :** 
 - 1 feuille de bloc par groupe (4 groupes)
-- 1 feuille A3 (pour la mise en commun)
+- 1 feuille A3 (pour la mise en commun, à apporter)
 - Des marqueurs et surligneurs pour la mise en page
 - 1 paire de ciseau pour découper et distribuer les situations aux 4 groupes
+- Les feuilles avec les situations (à imprimer et découper pour distribuer aux élèves)
 
 **Compétences travaillées :** 
 - Travail de groupe
