@@ -4,7 +4,7 @@
 
 Bienvenue sur mon portfolio pédagogique. Vous trouverez ici une sélection d'activités conçues pour accompagner les apprentissages.
 
-Ce site rassemble des **activités, jeux, ressources et fiches pédagogiques** destinés principalement aux élèves et aux enseignants.
+Ce site rassemble des **activités, jeux, ressources et fiches pédagogiques** destinés principalement aux élèves et aux enseignants ayant comme base **le référentiel de formation manuelle, technique, technologique et numérique** de la dédération Wallonie-Bruxelles (Juin 2022).
 
 ## Présentation:
 
@@ -186,8 +186,7 @@ Tu peux utiliser les activités pour :
 **Adresse e-mail :** [aliciakindt2405@gmail.com](mailto:aliciakindt2405@gmail.com)
 
 ## Bibliographie
-Activité 1, activité 2, activité 4: Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), 
-Activité 3: Canva, Leçon: Info données sécurité
-Activité 5: -
-
+Activité 1, activité 2, activité 4: Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique**
+Activité 3: Canva, Leçon: Info données sécurité, **référentiel de formation manuelle, technique, technologique et numérique**
+Activité 5: Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique**
 
