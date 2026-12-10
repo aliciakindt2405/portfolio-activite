@@ -19,13 +19,13 @@ Proposer des activités pédagogiques :
 -  **Créatives** : favoriser la participation et la réflexion.
 
 ### Pour qui ?
-
 | Public | Utilisation |
 |---|---|
-|  Enseignants | Trouver des activités et ressources pour leurs cours sur base du référentiel de formation manuelle, technique, technologique et numérique|
+|  Enseignants | Trouver des activités et ressources pour leurs cours sur base du référentiel de formation manuelle, technique, technologique et numérique |
 |  Élèves | Réviser et apprendre de manière ludique |
 |  Étudiants | Découvrir ou créer des activités pédagogiques |
 |  Autres | Utiliser des activités éducatives à la maison ou en groupe |
+
 ---
 
 #  Activités par niveau
