@@ -127,7 +127,7 @@ Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser corre
 - 1 paire de ciseau pour découper et distribuer les situations aux 4 groupes
 
 **Compétences travaillées :** 
-- Le travail de groupe
+- Travail de groupe
 - Interagir dans un espace numérique
 - Prévenir les risques causés par le numérique
 
