@@ -4,7 +4,7 @@
 
 Bienvenue sur mon portfolio pédagogique. Vous trouverez ici une sélection d'activités conçues pour accompagner les apprentissages.
 
-Ce site rassemble des **activités, jeux, ressources et fiches pédagogiques** destinés principalement aux élèves et aux enseignants ayant comme base **le référentiel de formation manuelle, technique, technologique et numérique** de la dédération Wallonie-Bruxelles (Juin 2022).
+Ce site rassemble des **activités, jeux, ressources et fiches pédagogiques** destinés principalement aux élèves et aux enseignants ayant comme base **le référentiel de formation manuelle, technique, technologique et numérique** de la fédération Wallonie-Bruxelles (Juin 2022).
 
 ## Présentation:
 
