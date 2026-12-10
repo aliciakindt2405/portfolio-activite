@@ -22,7 +22,8 @@ Proposer des activités pédagogiques :
 
 | Public | Utilisation |
 |---|---|
-|  Enseignants | Trouver des activités et ressources pour leurs cours |
+|  Enseignants | Trouver des activités et ressources pour leurs cours sur base du **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"**
+ |
 |  Élèves | Réviser et apprendre de manière ludique |
 |  Étudiants | Découvrir ou créer des activités pédagogiques |
 |  Autres | Utiliser des activités éducatives à la maison ou en groupe |
