@@ -185,13 +185,13 @@ Tu peux utiliser les activités pour :
 
 **Adresse e-mail :** [aliciakindt2405@gmail.com](mailto:aliciakindt2405@gmail.com)
 
-## Bibliographie
-# Activité 1, activité 2, activité 4: 
+# Bibliographie
+## Activité 1, activité 2, activité 4: 
 Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique**
 
-# Activité 3: 
+## Activité 3: 
 Canva, Leçon: Info données sécurité, **référentiel de formation manuelle, technique, technologique et numérique**
 
-# Activité 5: 
+## Activité 5: 
 Leçon: Info données sécurité, Chatgpt(Intelligence Artificielle), **référentiel de formation manuelle, technique, technologique et numérique**
 
