@@ -43,7 +43,7 @@ Proposer des activités pédagogiques :
 ## Activité 1 — [Jeu de l'oie]
 
 **Description :**  
-Jeu de l'oie adapter à un niveau S1 crée dans le but d'apprendre et de découvrir à la fois le numérique (hardware, software, ...). Cette activité est en lien avec le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: INFORMATIONS ET DONNEES**
+Jeu de l'oie adapter à un niveau S1 crée dans le but d'apprendre et de découvrir à la fois le numérique (hardware, software, ...). Cette activité est en lien avec le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: "INFORMATIONS ET DONNEES"**
 
 **Public / niveau :** 1ere secondaire (S1)  
 
@@ -70,7 +70,7 @@ Jeu de l'oie adapter à un niveau S1 crée dans le but d'apprendre et de découv
 ## Activité 2 — [Les paires numériques]
 
 **Description :**  
-Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon ludique en ayant comme base le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: INFORMATIONS ET DONNEES et CREATIONS DE CONTENUS**
+Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon ludique en ayant comme base le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: "INFORMATIONS ET DONNEES et CREATIONS DE CONTENUS"**
 
 
 **Public / niveau :** 2eme secondaire (S2)
@@ -93,7 +93,7 @@ Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon lu
 ## Activité 3 — [Mot croisé]
 
 **Description :**  
-Mot croisé de niveau P6 pour apprendre des termes numériques à connaître, dans le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: CREATIONS DE CONTENUS ET SECURITE**
+Mot croisé de niveau P6 pour apprendre des termes numériques à connaître, dans le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: "CREATIONS DE CONTENUS et SECURITE"**
 
 
 **Public / niveau :** 6eme primaire (P6)  
@@ -116,7 +116,7 @@ Mot croisé de niveau P6 pour apprendre des termes numériques à connaître, da
 ## Activité 4 — [Gardiens Numériques]
 
 **Description :**  
-Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser correctement les matériels informatiques et les espaces collaboratifs, en combinant le respect de la nétiquette, l'hygiène numérique sur postes partagés (déconnexion, secret des mots de passe), la minimisation des données personnelles et le réflexe de confiance envers un adulte en cas d'erreur. Basé sur le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: CREATIONS DE CONTENUS et COMMUNICATION ET COLLABORATION**
+Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser correctement les matériels informatiques et les espaces collaboratifs, en combinant le respect de la nétiquette, l'hygiène numérique sur postes partagés (déconnexion, secret des mots de passe), la minimisation des données personnelles et le réflexe de confiance envers un adulte en cas d'erreur. Basé sur le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: "CREATIONS DE CONTENUS et COMMUNICATION ET COLLABORATION"**
 
 
 **Public / niveau :** 5eme primaire (P5)  
