@@ -2,7 +2,8 @@
 
 ## Portfolio d'activité ##
 
-Ce portfolio regroupe différentes activités pédagogiques allant de la 5e primaire à la 3e secondaire.
+Ce portfolio regroupe différentes activités pédagogiques allant de la 5e primaire à la 3e secondaire. [Ouvrir le portfolio](portfolio_pedagogique_5.md)
+
 
 La plupart des documents sont sous la forme Doc.x (ils sont donc modifiables). Ceux en pdf ne le sont pas.
 
