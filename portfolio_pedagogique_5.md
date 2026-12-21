@@ -142,28 +142,21 @@ Charte à réaliser dans le but d'apprendre aux élèves de P5 à utiliser corre
 ## Activité 5 — INTELLIGENCE ARTFICIELLE
 
 **Description :**  
----
+Activité à réaliser dans le but d'apprendre aux élèves de S3 à identifier les différentes utilisations de l'intelligence artificielle et à distinguer les situations qui utilisent l'IA de celles qui ne l'utilisent pas. Basé sur le **"RÉFÉRENTIEL DE FORMATION MANUELLE, TECHNIQUE, TECHNOLOGIQUE ET NUMÉRIQUE"** sur la partie **Volet 2 Numérique: "CREATIONS DE CONTENUS"**. Le professeur a un rôle d'aide. Il débloque les élèves, il explique si besoin. Il corrige les réponses données par les élèves. Les élèves ont un rôle d'identificateur, ils analysent les différentes situations et les classent selon qu'elles utilisent ou non l'intelligence artificielle.
 
-**Public / niveau :** ---  
+**Public / niveau :** 3eme secondaire (S3)
 
-**Durée :** -----  
+**Durée :** 20 minutes  
 
 **Matériel nécessaire :** 
-- 
-- 
-- 
-- 
-- 
-- 
+- Tableau interactif, tablettes ou chromebooks
+
 **Compétences travaillées :** 
-- 
--
-- 
-- 
+- Classement en catégories
+- Travail de groupe
+- Comprendre l'utilisation de l'IA
 
-**Lien vers l'activité :** [Ouvrir l'activité](COLLER_LE_LIEN_ICI)
-
-**Lien vers les documents :** [Accéder aux documents](COLLER_LE_LIEN_ICI)
+**Lien vers l'activité :** [Ouvrir l'activité](https://learningapps.org/display?v=psj03n32t26)
 
 ---
 
