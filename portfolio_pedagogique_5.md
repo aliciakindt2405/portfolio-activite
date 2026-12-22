@@ -146,7 +146,7 @@ Activité à réaliser dans le but d'apprendre aux élèves de S3 à identifier 
 
 **Public / niveau :** 3eme secondaire (S3)
 
-**Durée :** 20 minutes  
+**Durée :** +-20 minutes  
 
 **Matériel nécessaire :** 
 - Tableau interactif, tablettes ou chromebooks
@@ -156,7 +156,8 @@ Activité à réaliser dans le but d'apprendre aux élèves de S3 à identifier 
 - Travail de groupe
 - Comprendre l'utilisation de l'IA
 
-**Lien vers l'activité :** [Ouvrir l'activité](https://learningapps.org/display?v=psj03n32t26)
+**Lien vers l'activité en ligne :** [Ouvrir l'activité en ligne](https://learningapps.org/display?v=psj03n32t26)
+**Lien vers l'activité :** [Ouvrir l'activité](/Activité%205%20-%20LearningApps/)
 
 ---
 
