@@ -78,7 +78,7 @@ Jeu de cartes adapter à un niveau S2 crée dans le but d'apprendre de façon lu
 **Durée :** +-30 min  
 
 **Matériel nécessaire :** 
-- Cartes (à imprimer et découper)
+- Cartes (à imprimer et découper, et peut être utilisé comme correctif pour l'enseignant également)
 - Règle du jeu (à imprimer ou expliquer en classe)
 
 **Compétences travaillées :** 
