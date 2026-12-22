@@ -9,7 +9,7 @@ Toutes les activités proposées sont rigoureusement alignées sur le Référent
 
 **Elles s'inspirent également:**
 - Du cours suivi à la HELHa (Info données sécurité)
-- D'idées et de ressources créatives issues de l'intelligence artificielle (ChatGPT) et de plateformes d'édition comme Canva
+- D'idées et de ressources créatives issues de l'intelligence artificielle (ChatGPT) et de plateformes d'édition comme Canva et LearningApps.org
 
 *Chaque activité* cible des compétences précises parmi les volets clés du numérique (informations et données, création de contenus, sécurité, communication et collaboration) 
 
