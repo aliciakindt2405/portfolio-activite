@@ -146,7 +146,7 @@ Activité à réaliser dans le but d'apprendre aux élèves de S3 à identifier 
 
 **Public / niveau :** 3eme secondaire (S3)
 
-**Durée :** 20 minutes  
+**Durée :** +-20 minutes  
 
 **Matériel nécessaire :** 
 - Tableau interactif, tablettes ou chromebooks
